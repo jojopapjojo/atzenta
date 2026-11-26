@@ -1,5 +1,5 @@
 // Ατζέντα — offline cache. Bump VERSION when the app files change.
-const VERSION = 'atzenta-v5';
+const VERSION = 'atzenta-v6';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
